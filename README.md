@@ -1,4 +1,4 @@
 # climatebot
 
-ide = Website yang menunjukan cara mengurangi sampah makanan (food waste) dan mengolah sampah organik menjadi kompos atau eco-enzyme.
+ide = Membuat bot yang mengukur emisi dari transportasi harian (motor/mobil), penggunaan listrik rumah tangga, dan konsumsi makanan.
 
